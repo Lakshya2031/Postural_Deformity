@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Virtual environments
+myvenv/
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Data / secrets
+project/dataset/kaggle.json
+project/dataset/kaki-bowlegs-1/train/
+project/dataset/kaki-bowlegs-1/val/
+project/dataset/kaki-bowlegs-1/*.cache
+
+# Large training artifacts
+project/runs/
+
+# Generated artifacts
+benchmark_results.json
+
+# Local temp files
+**/tempCodeRunnerFile.py
+
+# Caches
+*.cache
